@@ -47,7 +47,7 @@ export default function Home() {
   }
 
   async function recognizeDigit() {
-    if (!file) {
+if (!file) {
       setError("Choose an image before starting recognition.");
       return;
     }
@@ -100,6 +100,10 @@ export default function Home() {
           Upload an image containing one handwritten digit from 0 to 9.
         </p>
 
+        <p className="mt-2 text-xs text-slate-500">
+          API URL: {process.env.NEXT_PUBLIC_API_URL ?? "(not set)"}
+        </p>
+
         <label className="mt-6 block font-medium" htmlFor="digit-image">
           Choose an image
         </label>
@@ -110,8 +114,7 @@ export default function Home() {
           onChange={handleFile}
           className="mt-2 block w-full rounded border p-3"
         />
-
-        {preview && (
+{preview && (
           <div className="mt-5">
             <p className="mb-2 font-medium">Image preview</p>
             <img
