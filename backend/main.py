@@ -16,7 +16,7 @@ app = FastAPI(title="Handwritten Digit Recognition API")
 # Override on Railway with ALLOWED_ORIGINS="https://a.com,https://b.com".
 DEFAULT_ORIGINS = [
     "http://localhost:3000",
-    "https://robust-enjoyment-production-8df0cc5b.up.railway.app",
+    "https://robust-enjoyment-production-8df0cc5b.up.railway.app"
 ]
 ALLOWED_ORIGINS = [
     o.strip()
